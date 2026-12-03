@@ -29,7 +29,7 @@ const ICONS = {
     "unioeste": {
       "nome": "UNIOESTE",
       "site": "https://www.unioeste.br/portal/",
-      "imagem": "https://drive.google.com/thumbnail?id=1sfaNUtU7C3bTcJdEEOSWdl38BXOwrg9b&sz=w1000",
+      "imagem": "https://www.unioeste.br/portal/images/logo-unioeste-png-rgb.png",
       "nomeCompleto": "Universidade Estadual do Oeste do Paraná",
       "tipo": "Pública",
       "ingresso": [
@@ -50,7 +50,7 @@ const ICONS = {
     "unila": {
       "nome": "UNILA",
       "site": "https://portal.unila.edu.br/",
-      "imagem": "https://drive.google.com/thumbnail?id=14rByMsupKsHsbIKFa3p_Ut7LUYRYsxJR&sz=w1000",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/07/Unila.jpg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
       "nomeCompleto": "Universidade Federal da Integração Latino-Americana",
       "tipo": "Pública",
       "ingresso": [
@@ -81,7 +81,7 @@ const ICONS = {
     "utfpr": {
       "nome": "UTFPR",
       "site": "https://www.utfpr.edu.br/",
-      "imagem": "https://drive.google.com/thumbnail?id=1eGxCTczTvixuAVxWTUCZ7XPC_SPPmzbU&sz=w1000",
+      "imagem": "https://upload.wikimedia.org/wikipedia/commons/0/06/UTFPR_logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original",
       "nomeCompleto": "Universidade Tecnológica Federal do Paraná",
       "tipo": "Pública",
       "ingresso": [
