@@ -109,7 +109,7 @@ const ICONS = {
     "ifpr": {
       "nome": "IFPR",
       "site": "https://ifpr.edu.br/",
-      "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeX3OqWCTD1Nhmr-vqHAUQBgH9GrXgr2_tZpkgePwIcQ&s=10",
+      "imagem": "https://ifpr.edu.br/wp-content/uploads/2016/02/logo1.png",
       "nomeCompleto": "Instituto Federal do Paraná",
       "tipo": "Pública",
       "ingresso": [
