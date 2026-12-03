@@ -241,7 +241,7 @@ const ICONS = {
     "uniamerica": {
       "nome": "Uniamérica",
       "site": "https://uniamerica.br/",
-      "imagem": "https://drive.google.com/thumbnail?id=1uR0AIc7WrXKT5DobWH9t1RyXj8CwMhy2&sz=w1000",
+      "imagem": "https://unidesco.uniamerica.br/images/logo-brand.png",
       "nomeCompleto": "Centro Universitário União das Américas (Uniamérica — grupo Descomplica)",
       "tipo": "Privada",
       "ingresso": [
